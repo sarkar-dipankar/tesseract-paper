@@ -8,3 +8,7 @@ In the rapidly evolving domain of distributed ledger technology, scalability and
 Arxiv: https://arxiv.org/abs/2311.00422
 
 PDF: https://arxiv.org/pdf/2311.00422.pdf
+
+## License
+
+Copyright (c) 2024-2026 Dipankar Sarkar. The paper text, figures and LaTeX sources are licensed under [CC BY 4.0](LICENSE). The NeurIPS style file (`neurips_2021.sty`) is third-party and keeps its own terms.
